@@ -1,0 +1,7 @@
+LOCK THE CHARACTER, LOCK THE LOOK
+1 SHEET: Front/side/back + 6 expressions. Anchors: face, hair silhouette, outfit, 3-color palette, proportions, signature prop. Save CHAR_v1; never redesign mid-film.
+2 SHOT: [CHAR_v1 ref/LoRA] + [action/expression] + [camera size/lens/move] + [lighting] + [background plate] + [style]. Negative: new face/hair/outfit, extra fingers, morphing, text.
+3 CONTINUITY: Same seed family, wardrobe, props, palette; start from previous last frame; match eyeline/screen direction; change ONE variable per retake.
+4 SOUND: One voice profile (age/accent/pitch/pace), same clone settings; dialogue ≤12 words/shot, viseme lip-sync, room tone under cuts, music/SFX cued to action, -14 LUFS.
+5 FINISH: Upscale 2x, interpolate pans only, deflicker, repair hands/labels; export 1080x1920 H.264. Reject any shot where silhouette, palette or voice differs.
+FIX: drift→raise ref weight, lower motion; flicker→lock seed/light; lip drift→shorten line.
